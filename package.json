@@ -1,0 +1,17 @@
+{
+  "name": "camly",
+  "version": "0.1.0",
+  "description": "Camera intelligence in one API call: ask your cameras questions in plain words.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/client.test.js" },
+  "keywords": ["camera", "computer-vision", "cctv", "ip-camera", "ai", "raspberry-pi", "esp32", "n8n"],
+  "homepage": "https://camly.ai/api",
+  "repository": { "type": "git", "url": "git+https://github.com/o-messai/camly-js.git" },
+  "author": "Camly <contact@camly.ai>",
+  "license": "MIT"
+}
