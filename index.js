@@ -1,6 +1,6 @@
 // Camly: camera intelligence in one API call. Node 18+ (built-in fetch), no dependencies.
 //
-//   import { Camly } from 'camly';
+//   import { Camly } from 'camly-ai';
 //   const camly = new Camly();               // reads CAMLY_API_KEY
 //   const run = await camly.check('exit.jpg', 'Is the marked fire exit blocked?');
 //   console.log(run.result.flagged);

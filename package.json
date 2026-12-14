@@ -1,5 +1,5 @@
 {
-  "name": "camly",
+  "name": "camly-ai",
   "version": "0.1.0",
   "description": "Camera intelligence in one API call: ask your cameras questions in plain words.",
   "type": "module",

@@ -4,7 +4,7 @@ Ask your cameras questions in plain words, and get a structured answer back.
 Node 18+, no dependencies.
 
 ```js
-import { Camly } from 'camly';
+import { Camly } from 'camly-ai';
 
 const camly = new Camly(); // reads CAMLY_API_KEY
 const run = await camly.check('exit.jpg', 'Is the marked fire exit blocked?');
@@ -14,7 +14,7 @@ console.log(run.result.flagged, run.result.description);
 ## Install
 
 ```bash
-npm install github:o-messai/camly-js
+npm install camly-ai
 ```
 
 ## Get a key
@@ -52,7 +52,7 @@ Check deliveries on your server (Express):
 
 ```js
 import express from 'express';
-import { verifyWebhook } from 'camly';
+import { verifyWebhook } from 'camly-ai';
 
 const app = express();
 app.post('/camly', express.raw({ type: 'application/json' }), (req, res) => {
