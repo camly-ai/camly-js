@@ -76,8 +76,8 @@ Rate limits and server errors are retried twice. TypeScript types included.
 ## Links
 
 - Docs: https://platform.camly.ai/docs
-- Examples (Raspberry Pi, ESP32-CAM, n8n): https://github.com/o-messai/camly-examples
-- Python: https://github.com/o-messai/camly-python
+- Examples (Raspberry Pi, ESP32-CAM, n8n): https://github.com/camly-ai/camly-examples
+- Python: https://github.com/camly-ai/camly-python
 - Contact: contact@camly.ai
 
 MIT licence.

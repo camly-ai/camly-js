@@ -11,7 +11,7 @@
   "scripts": { "test": "node --test test/client.test.js" },
   "keywords": ["camera", "computer-vision", "cctv", "ip-camera", "ai", "raspberry-pi", "esp32", "n8n"],
   "homepage": "https://camly.ai/api",
-  "repository": { "type": "git", "url": "git+https://github.com/o-messai/camly-js.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/camly-ai/camly-js.git" },
   "author": "Camly <contact@camly.ai>",
   "license": "MIT"
 }
