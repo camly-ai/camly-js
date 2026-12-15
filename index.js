@@ -11,7 +11,7 @@ import { createHmac, timingSafeEqual } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 
 const DEFAULT_BASE_URL = 'https://api.camly.ai';
-const VERSION = '0.1.0';
+const VERSION = '2.1.0';
 
 export class CamlyError extends Error {
   constructor(status, error = {}) {
